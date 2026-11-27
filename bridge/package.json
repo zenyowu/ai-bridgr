@@ -1,0 +1,15 @@
+{
+  "name": "ai-bridge",
+  "version": "5.0.0",
+  "type": "module",
+  "description": "Async multi-AI orchestrator MCP: job queue reviews for Cursor, Antigravity (agy), ChatGPT (Codex), and Claude Code",
+  "scripts": {
+    "start": "node index.js",
+    "daemon": "node daemon.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}

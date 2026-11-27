@@ -1,0 +1,4 @@
+node_modules/
+bridge/node_modules/
+*.tmp
+.DS_Store
